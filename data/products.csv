@@ -1,0 +1,51 @@
+product_id,product_name,category,subcategory,list_price
+1001,Juice BEV-01,Beverages,Juice,85.58
+1002,Juice BEV-02,Beverages,Juice,176.63
+1003,Juice BEV-03,Beverages,Juice,53.49
+1004,Juice BEV-04,Beverages,Juice,141.12
+1005,Juice BEV-05,Beverages,Juice,145.95
+1006,Water BEV-01,Beverages,Water,83.68
+1007,Water BEV-02,Beverages,Water,171.67
+1008,Water BEV-03,Beverages,Water,155.34
+1009,Water BEV-04,Beverages,Water,229.5
+1010,Water BEV-05,Beverages,Water,136.1
+1011,Soft drink BEV-01,Beverages,Soft drink,155.8
+1012,Soft drink BEV-02,Beverages,Soft drink,131.53
+1013,Soft drink BEV-03,Beverages,Soft drink,14.98
+1014,Soft drink BEV-04,Beverages,Soft drink,210.04
+1015,Soft drink BEV-05,Beverages,Soft drink,223.27
+1016,Chips SNA-01,Snacks,Chips,231.98
+1017,Chips SNA-02,Snacks,Chips,227.16
+1018,Chips SNA-03,Snacks,Chips,59.73
+1019,Chips SNA-04,Snacks,Chips,165.65
+1020,Chips SNA-05,Snacks,Chips,175.88
+1021,Biscuits SNA-01,Snacks,Biscuits,195.8
+1022,Biscuits SNA-02,Snacks,Biscuits,72.48
+1023,Biscuits SNA-03,Snacks,Biscuits,63.18
+1024,Biscuits SNA-04,Snacks,Biscuits,151.49
+1025,Biscuits SNA-05,Snacks,Biscuits,92.67
+1026,Nuts SNA-01,Snacks,Nuts,123.52
+1027,Nuts SNA-02,Snacks,Nuts,126.22
+1028,Nuts SNA-03,Snacks,Nuts,224.68
+1029,Nuts SNA-04,Snacks,Nuts,115.3
+1030,Nuts SNA-05,Snacks,Nuts,183.66
+1031,Detergent HOM-01,Home care,Detergent,58.68
+1032,Detergent HOM-02,Home care,Detergent,24.36
+1033,Detergent HOM-03,Home care,Detergent,63.57
+1034,Detergent HOM-04,Home care,Detergent,131.43
+1035,Detergent HOM-05,Home care,Detergent,227.28
+1036,Cleaning HOM-01,Home care,Cleaning,122.36
+1037,Cleaning HOM-02,Home care,Cleaning,41.63
+1038,Cleaning HOM-03,Home care,Cleaning,200.0
+1039,Cleaning HOM-04,Home care,Cleaning,150.68
+1040,Cleaning HOM-05,Home care,Cleaning,183.31
+1041,Soap PER-01,Personal care,Soap,236.02
+1042,Soap PER-02,Personal care,Soap,185.91
+1043,Soap PER-03,Personal care,Soap,190.03
+1044,Soap PER-04,Personal care,Soap,162.43
+1045,Soap PER-05,Personal care,Soap,48.54
+1046,Shampoo PER-01,Personal care,Shampoo,179.33
+1047,Shampoo PER-02,Personal care,Shampoo,198.58
+1048,Shampoo PER-03,Personal care,Shampoo,210.57
+1049,Shampoo PER-04,Personal care,Shampoo,94.28
+1050,Shampoo PER-05,Personal care,Shampoo,129.67
