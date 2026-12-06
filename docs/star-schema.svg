@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="470" viewBox="0 0 960 470" font-family="DejaVu Sans, Arial, sans-serif">
+  <rect width="960" height="470" fill="#ffffff"/>
+  <text x="480" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#111">egypt-retail-dwh — star schema</text>
+
+  <rect x="330" y="165" width="300" height="160" rx="6" fill="#e8f0fb" stroke="#1a4f8b" stroke-width="2"/>
+  <text x="480" y="190" text-anchor="middle" font-size="14" font-weight="bold" fill="#123c6b">fact_sales</text>
+  <text x="342" y="212" font-size="11" fill="#123c6b">sales_key (PK)</text>
+  <text x="342" y="229" font-size="11" fill="#123c6b">order_id</text>
+  <text x="342" y="246" font-size="11" fill="#123c6b">date_key (FK)</text>
+  <text x="342" y="263" font-size="11" fill="#123c6b">customer_key (FK)</text>
+  <text x="342" y="280" font-size="11" fill="#123c6b">product_key (FK)</text>
+  <text x="342" y="297" font-size="11" fill="#123c6b">quantity, unit_price, discount_amount</text>
+  <text x="342" y="313" font-size="11" fill="#123c6b">net_amount (computed)</text>
+
+  <rect x="30" y="60" width="210" height="105" rx="6" fill="#f4f7f2" stroke="#4a7a3a" stroke-width="2"/>
+  <text x="135" y="84" text-anchor="middle" font-size="13" font-weight="bold" fill="#2f5226">dim_date</text>
+  <text x="42" y="106" font-size="11" fill="#2f5226">date_key (PK, yyyymmdd)</text>
+  <text x="42" y="123" font-size="11" fill="#2f5226">full_date, year_no, quarter_no</text>
+  <text x="42" y="140" font-size="11" fill="#2f5226">month_no, month_name, day_name</text>
+  <text x="42" y="157" font-size="11" fill="#2f5226">is_weekend</text>
+
+  <rect x="30" y="290" width="210" height="120" rx="6" fill="#fdf4e7" stroke="#b07a22" stroke-width="2"/>
+  <text x="135" y="314" text-anchor="middle" font-size="13" font-weight="bold" fill="#7a5215">dim_product (type 1)</text>
+  <text x="42" y="336" font-size="11" fill="#7a5215">product_key (PK)</text>
+  <text x="42" y="353" font-size="11" fill="#7a5215">product_id (natural key)</text>
+  <text x="42" y="370" font-size="11" fill="#7a5215">product_name, category</text>
+  <text x="42" y="387" font-size="11" fill="#7a5215">subcategory, list_price</text>
+
+  <rect x="720" y="150" width="215" height="190" rx="6" fill="#fbeef0" stroke="#a63b52" stroke-width="2"/>
+  <text x="827" y="174" text-anchor="middle" font-size="13" font-weight="bold" fill="#7d2739">dim_customer (SCD type 2)</text>
+  <text x="732" y="196" font-size="11" fill="#7d2739">customer_key (PK, per version)</text>
+  <text x="732" y="213" font-size="11" fill="#7d2739">customer_id (natural key)</text>
+  <text x="732" y="230" font-size="11" fill="#7d2739">customer_name, city, segment</text>
+  <text x="732" y="247" font-size="11" fill="#7d2739">valid_from, valid_to</text>
+  <text x="732" y="264" font-size="11" fill="#7d2739">is_current, version_no</text>
+  <text x="732" y="288" font-size="10" fill="#7d2739">a change of city or segment closes</text>
+  <text x="732" y="302" font-size="10" fill="#7d2739">the old row and opens a new one</text>
+
+  <line x1="240" y1="112" x2="330" y2="205" stroke="#4a7a3a" stroke-width="1.6"/>
+  <line x1="240" y1="350" x2="330" y2="285" stroke="#b07a22" stroke-width="1.6"/>
+  <line x1="720" y1="245" x2="630" y2="245" stroke="#a63b52" stroke-width="1.6"/>
+  <text x="632" y="238" font-size="10" fill="#a63b52">as-of sale date</text>
+  <text x="252" y="108" font-size="10" fill="#4a7a3a">1 : N</text>
+  <text x="262" y="330" font-size="10" fill="#b07a22">1 : N</text>
+  <text x="30" y="440" font-size="11" fill="#555">staging: stg.product_raw / stg.customer_raw / stg.sales_raw (CSV landing, no transformation)</text>
+  <text x="30" y="458" font-size="11" fill="#555">unknown members: customer_key = -1, product_key = -1 so no sale is lost on a lookup miss</text>
+</svg>
